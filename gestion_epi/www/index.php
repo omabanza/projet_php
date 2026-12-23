@@ -28,20 +28,26 @@ if (isset($_GET['route'])) {
 }
 
 //We switch to the good controller
-switch ($route) {
+sswitch ($route) {
     case '':
         $ctrl = new DefaultView();
         $ctrl->welcome();
         break;
-        
+
     case 'manufacturers':
-        
         $ctrl = new ManufacturerCtrl();
         break;
-            
+
+    case 'print':
+        $ctrl = new \controller\PrintCtrl();
+        break;
+
+    case 'xml':
+        $ctrl = new \controller\XmlCtrl();
+        break;
+
     default:
         $ctrl = new DefaultView();
         $ctrl->error404();
         break;
-        
 }
