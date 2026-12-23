@@ -28,7 +28,7 @@ if (isset($_GET['route'])) {
 }
 
 //We switch to the good controller
-sswitch ($route) {
+switch ($route) {
     case '':
         $ctrl = new DefaultView();
         $ctrl->welcome();
