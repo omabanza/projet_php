@@ -111,3 +111,13 @@ footer img {
 #notification {
 	color: green;
 }
+/*Print styles
+-------------------------------------------------------*/
+@media print {
+    header, footer, nav, .no-print { display: none !important; }
+    body { background: white; width: 100%; margin: 0; }
+    article { padding: 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 11pt; }
+    th, td { border: 1px solid black; padding: 4px 6px; }
+    h2, h3 { page-break-after: avoid; }
+}
